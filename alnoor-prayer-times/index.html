@@ -171,6 +171,12 @@
 
   footer { margin-top: 40px; text-align: center; font-size: 0.85rem; color: var(--ink-soft); }
   .updated { margin-top: 4px; font-size: 0.8rem; color: #8b968f; }
+  .access-banner { display: block; margin-top: 18px; background: var(--green); color: #f3f1e8; text-decoration: none;
+    border-radius: 14px; padding: 18px 20px; border: 2px solid var(--gold); }
+  .access-banner:hover { background: var(--green-deep); }
+  .access-banner:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  .access-banner strong { display: block; font-size: 1.25rem; font-weight: 600; }
+  .access-banner span { display: block; margin-top: 4px; font-size: 1rem; color: #dfe7e1; }
   .join { margin-bottom: 14px; }
   .join a { color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .join a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
@@ -186,6 +192,11 @@
 </header>
 
 <div class="wrap">
+  <a class="access-banner" href="access/">
+    <strong>Masjid access &rarr;</strong>
+    <span>Request your personal QR code. Free for everyone.</span>
+  </a>
+
 
   <div class="section-label"><h2>Current Times</h2></div>
 
@@ -243,9 +254,6 @@
   </section>
 
   <footer>
-    <div class="join">
-      <a href="access/">Masjid access (QR code request)</a>
-    </div>
     <div class="join">
       <a href="https://chat.whatsapp.com/HqzaV2K3kNnFWOpHNICH0n?mode=gi_t" rel="noopener">Join our WhatsApp group</a>
       <small>Requests are approved by the group admins.</small>
